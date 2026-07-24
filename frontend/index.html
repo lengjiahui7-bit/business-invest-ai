@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RationalInvest AI — Rational Stock Investment Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar: brand + principles ledger -->
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark">RI</span>
+        <div class="brand-text">
+          <h1>RationalInvest <em>AI</em></h1>
+          <p class="brand-sub">Rational Stock Investment Management</p>
+        </div>
+      </div>
+
+      <div class="ledger">
+        <p class="ledger-title">Core Principles</p>
+        <ul class="ledger-list">
+          <li><span class="ledger-index">I.</span> Think in decades, not headlines</li>
+          <li><span class="ledger-index">II.</span> Diversify before you diagnose</li>
+          <li><span class="ledger-index">III.</span> Size positions to your risk, not your hope</li>
+          <li><span class="ledger-index">IV.</span> Question the emotion before the trade</li>
+        </ul>
+      </div>
+
+      <div class="quick-prompts">
+        <p class="ledger-title">Ask about</p>
+        <button class="chip" data-prompt="How should I diversify a small stock portfolio?">Diversification</button>
+        <button class="chip" data-prompt="Explain dollar-cost averaging and when it makes sense.">Dollar-cost averaging</button>
+        <button class="chip" data-prompt="What behavioral biases most commonly hurt individual investors?">Behavioral biases</button>
+        <button class="chip" data-prompt="How do I think about position sizing and risk management?">Position sizing</button>
+      </div>
+
+      <p class="disclaimer">
+        Educational content only — not financial advice. Always consider your own
+        circumstances or consult a licensed professional.
+      </p>
+    </aside>
+
+    <!-- Main chat panel -->
+    <main class="chat-panel">
+      <header class="chat-header">
+        <div>
+          <h2>Investment Reasoning Desk</h2>
+          <p class="status"><span class="status-dot"></span>Connected to DeepSeek</p>
+        </div>
+        <button id="clear-btn" class="ghost-btn">Clear conversation</button>
+      </header>
+
+      <section id="messages" class="messages" aria-live="polite">
+        <div class="message assistant">
+          <div class="avatar">RI</div>
+          <div class="bubble">
+            Welcome. I'm here to help you reason calmly about stock investing —
+            risk, diversification, valuation basics, and the psychology of good
+            decisions. What's on your mind today?
+          </div>
+        </div>
+      </section>
+
+      <form id="chat-form" class="composer">
+        <textarea
+          id="user-input"
+          placeholder="Ask a question about rational investing…"
+          rows="1"
+          required
+        ></textarea>
+        <button type="submit" id="send-btn" class="send-btn" aria-label="Send message">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 12h16M14 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </form>
+    </main>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
